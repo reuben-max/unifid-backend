@@ -40,7 +40,7 @@ app.post('/api/chat', async (req, res) => {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': "Bearer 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" 
+        'Authorization': "Bearer ${process.env.EXPRESS_APP_OPENAI_API_KEY}" 
       },
       body: JSON.stringify(req.body)
     });
